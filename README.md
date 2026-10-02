@@ -31,7 +31,8 @@
 |  Contribuidores | Função |      GitHub     |
 | :---:         | :---:  |  :---:          |
 | 🚩 Silvio Fernando Barbieri | `Pesquisador Visitante` | @Perfil do GitHub|
-| Melissa Ribeiro Romão Dias | `Aluna Bolsista` | [@melissaromao](https://github.com/melissaromao) |
+| Melissa Ribeiro Romão Dias | `Aluna Monitora ` | [@melissaromao](https://github.com/melissaromao) |
+| Henrique Bussi dos Santos | `Aluno Bolsista` | [@henriquebussi](https://github.com/henriquebussi) |
 
 ## [Squad 4️⃣](https://github.com/melissaromao/SB100/wiki/Squad-4%EF%B8%8F%E2%83%A3)
 > 🎯 Responsável pelo **transformers para agronegócio**.
