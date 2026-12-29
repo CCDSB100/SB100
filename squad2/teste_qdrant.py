@@ -1,9 +1,11 @@
+import os
+
 from qdrant_client import QdrantClient
 from qdrant_client.http import models
 
 client = QdrantClient(
     url="http://127.0.0.1:6333",
-    api_key="fwaoNYhMTH3vf2QfzrxajQ==",
+    api_key=os.getenv("QDRANT_API_KEY"),
     check_compatibility=False
 )
 
