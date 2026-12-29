@@ -1470,8 +1470,8 @@ from transformers import AutoTokenizer, AutoModelForMaskedLM
 # ============================================================
 # CONFIGURAÇÕES
 # ============================================================
-QDRANT_URL         = "https://57eb89f7-8062-4156-8bd9-761b749c9d3b.sa-east-1-0.aws.cloud.qdrant.io:6333"
-QDRANT_API_KEY     = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.o4SI3QmZtkdOUXK8KVRunQT1SymcxtZrkzUVCXmiZvQ"
+QDRANT_URL         = os.getenv("QDRANT_URL", "INSIRA_SUA_URL_QDRANT")
+QDRANT_API_KEY     = os.getenv("QDRANT_API_KEY", "INSIRA_SUA_API_KEY")
 COLLECTION_NAME    = "sb100"
 DENSE_VECTOR_NAME  = "vetor_denso"
 SPARSE_VECTOR_NAME = "vetor_esparso"
